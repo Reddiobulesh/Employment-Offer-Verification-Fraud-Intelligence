@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    background-color: #060a13;
+    color: #e2e8f0;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-weight: 400;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-weight: 600;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #080e1c;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1e2e52;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2b4273;
+  }
+}
+
+@layer components {
+  .app-container {
+    @apply w-full mx-auto px-4 sm:px-6 lg:px-0;
+  }
+
+  @media (min-width: 1024px) {
+    .app-container {
+      width: 80vw;
+      max-width: 80vw;
+    }
+  }
+
+  .score-value {
+    font-family: 'Roboto Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .cyber-panel {
+    @apply bg-navy-900 border border-slateborder rounded-lg shadow-panel;
+  }
+
+  .cyber-card {
+    @apply bg-navy-850 border border-slateborder/80 rounded-lg shadow-card;
+  }
+
+  .cyber-badge-trusted {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs font-medium bg-emerald-500/10 text-emerald-400 border border-emerald-500/25;
+  }
+
+  .cyber-badge-suspicious {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs font-medium bg-red-500/10 text-red-400 border border-red-500/25;
+  }
+
+  .cyber-badge-warning {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs font-medium bg-amber-500/10 text-amber-400 border border-amber-500/25;
+  }
+
+  .cyber-badge-unverified {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs font-medium bg-slate-500/10 text-slate-300 border border-slate-500/25;
+  }
+}

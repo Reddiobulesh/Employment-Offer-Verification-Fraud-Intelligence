@@ -1,0 +1,22 @@
+# Environments
+.env
+.env.local
+server/.env
+client/.env
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+
+# Node
+node_modules/
+dist/
+
+# Ephemeral scan files
+server/uploads/*
+!server/uploads/.gitkeep
+server/reports/*
+!server/reports/.gitkeep

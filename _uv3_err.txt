@@ -1,0 +1,7 @@
+INFO:     Will watch for changes in these directories: ['C:\\Users\\reddi\\.gemini\\antigravity\\scratch\\offer-letter-verifier\\server']
+INFO:     Uvicorn running on http://127.0.0.1:8013 (Press CTRL+C to quit)
+INFO:     Started reloader process [28904] using WatchFiles
+INFO:     Started server process [14240]
+INFO:     Waiting for application startup.
+2026-12-22 15:27:45,513 [WARNING] app.database: MongoDB unavailable (All nameservers failed to answer the query _mongodb._tcp.cluster0.i0adcnn.mongodb.net. IN SRV: ). Using ephemeral in-memory store.
+INFO:     Application startup complete.
